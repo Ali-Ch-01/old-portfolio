@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Warm Welcome by Ali</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/8c4b64eec9.js" crossorigin="anonymous"></script>
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+
+    <div id="header">
+        <div class="container">
+            <nav> 
+                <img src="img/logo.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#Services">Services</a></li>
+                    <li><a href="#Portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+
+                    <i class="fas fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+
+                <i class="fas fa-solid fa-bars" onclick="openmenu()"></i>
+
+            </nav>
+
+            <div class="header-text">
+
+               <p> End to End Developer</p>
+               <h1>Hi, I'm <span>Ali</span><br>From Pakistan</h1>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!------- About Section ------>
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="img/user.png" >
+
+                </div>
+
+                 <div class="about-col-2">
+                    <h1 id="About-Me"class="sub-title">About Me</h1>
+                    <p>
+                        I am an accomplished end-to-end developer with a passion for creating robust, scalable, and innovative solutions. My diverse skill set includes C++/C, HTML, CSS, JavaScript, Python, and WordPress, allowing me to handle projects from concept to deployment.
+                        I excel in building dynamic web interfaces using React.js and Node.js, with Tailwind CSS for modern design. My expertise extends to AI/ML for integrating intelligent algorithms and SQL and MongoDB for efficient data management.
+                        Proficient in Git and Docker, I ensure smooth version control and deployment. With a background in Assembly Language , I write highly efficient code and understand computer architecture deeply.
+                        I thrive on tackling complex challenges and continuously learning new technologies, making me a versatile and resourceful developer. 
+                    </p>
+
+                    <div class="tab-titles">
+
+                       <p class="tab-links active-link" onmouseover="opentab('Skills')">Skills </p>
+                       <p class="tab-links"onmouseover="opentab('Experience')">Experience </p>
+                       <p class="tab-links"onmouseover="opentab('Education')">Education </p>
+                       <p class="tab-links"onmouseover="opentab('Technologies')">Technologies </p>
+
+                    </div>
+
+                    <div class="tab-contents active-tab" id="Skills">
+                        <ul>
+                            <li><span>Front-End Developer</span><br>Designing Engaging User Interfaces</li>
+                            <li><span>Back-End Developer</span><br>Deploying Safe-Secure-Scalable Applications</li>
+                            <li><span>Game Developer</span><br>Unity | Unreal Engine For Creating Addictive Games</li>
+                            <li><span>AI | ML </span><br>Creating Robust ML Models </li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents"id="Experience">
+                        <ul>
+                            <li><span>Mindstorm Studios</span><br>Lahore | Jun 2024 - Aug 2024</li>
+                            <li><span>Digital Empowerment Pakistan</span><br>Lahore | Jun 2024 - Aug 2024</li>
+                            <li><span>Entracloud</span><br>Lahore | Jun 2024 - Aug 2024</li>
+                            <li><span>OctaNet Services Pvt Ltd </span><br>Lahore | Jun 2024 - Aug 2024</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="Education">
+                        <ul>
+                            <li><span>FAST-NUCES</span><br>Punjab Lahore | Aug 2021 - Aug 2025</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="Technologies">
+                        <ul class="skills-grid">
+                            <li>
+                                <span class="skill-icon"><i class="fa-brands fa-html5"></i></span>
+                                <span class="skill-name">HTML</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-brands fa-css3-alt"></i></span>
+                                <span class="skill-name">CSS</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-brands fa-js"></i></span>
+                                <span class="skill-name">JavaScript</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-solid fa-c"></i></span>
+                                <span class="skill-name">C++</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-brands fa-python"></i></span>
+                                <span class="skill-name">Python</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-brands fa-wordpress"></i></span>
+                                <span class="skill-name">WordPress</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-brands fa-git"></i></span>
+                                <span class="skill-name">Git</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-brands fa-docker"></i></span>
+                                <span class="skill-name">Docker</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-brands fa-react"></i></span>
+                                <span class="skill-name">React.js</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-brands fa-node-js"></i></span>
+                                <span class="skill-name">Node.js</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-solid fa-wind"></i></span>
+                                <span class="skill-name">Tailwind CSS</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-solid fa-atom"></i></span>
+                                <span class="skill-name">Electron</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-solid fa-server"></i></span>
+                                <span class="skill-name">MongoDB</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-solid fa-microchip"></i></span>
+                                <span class="skill-name">Assembly</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-solid fa-database"></i></span>
+                                <span class="skill-name">SQL Databases</span>
+                            </li>
+                            <li>
+                                <span class="skill-icon"><i class="fa-solid fa-brain"></i></span>
+                                <span class="skill-name">ML</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    
+                    
+                </div>
+
+               
+
+            </div>
+        </div>
+
+
+    </div>
+
+
+        <!------- Services  Section ------>
+
+        <div id="Services">
+            <div class="container">
+                <h1 class="sub-title">My Services</h1>
+
+                <div class="services-list">
+                    <div>
+                        <i class="fa-solid fa-code"></i>
+                        <h2>Web Development</h2>
+                        <p>Building Dynamic, Responsive Websites Using The Latest Web Technologies.</p>
+                        <a href="#">Learn More</a>
+                    </div>
+
+                    <div>
+                        <i class="fa-regular fa-window-maximize"></i>
+                        <h2>Front-End Development</h2>
+                        <p>Designing & Implementing User Interfaces With Focus On Aesthetics & Usability.</p>
+                        <a href="#">Learn More</a>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-database"></i>
+                        <h2>Back-End Development</h2>
+                        <p>Developing Secure & Scalable Server-Side Applications.</p>
+                        <a href="#">Learn More</a>
+                    </div>
+
+                    <div>
+                        <i class="fa-brands fa-connectdevelop"></i>
+                        <h2>AI/ML Integration</h2>
+                        <p> Implementing Intelligent Algorithms & Machine Learning Models To Enhance Functionality.</p>
+                        <a href="#">Learn More</a>
+                    </div>
+
+                    <div>
+                        <i class="fa-brands fa-wordpress-simple"></i>
+                        <h2>Content Management Systems</h2>
+                        <p> Creating & Managing Versatile Websites With WordPress.</p>
+                        <a href="#">Learn More</a>
+                    </div>
+
+                    <div>
+                        <i class="fa-brands fa-git-alt"></i>
+                        <h2>Version Control & Deployment</h2>
+                        <p> Using Git & Docker For Efficient Code Management & Seamless Deployment .</p>
+                        <a href="#">Learn More</a>
+                    </div>
+
+                    
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+        <!------- Portfolio Section ------>
+
+        <div id="Portfolio">
+
+            <div class="container">
+
+                <h1 id="My-Work" class="sub-title">My Work</h1>
+
+                <div class="work-list">
+                    <div class="work">
+                        <img src="img/Work1.jpg">
+
+                        <div class="layer">
+                            <h3>Fashion Store</h3>
+                            <p>
+                                Transforming online shopping with a seamless blend of convenience and diverse product offerings.
+                            </p>
+                            <a href="#"><i class="fa-solid fa-link"></i></a>
+
+
+                        </div>
+                    </div>
+                        
+                    <div class="work">
+                        <img src="img/Work2.png">
+
+                        <div class="layer">
+                            <h3>Inventory Management System</h3>
+                            <p>
+                                Optimizing business operations through streamlined inventory tracking and management solutions.
+                            </p>
+                            <a href="#"><i class="fa-solid fa-link"></i></a>
+
+
+                        </div>
+                    </div>
+                        
+                    <div class="work">
+                        <img src="img/Work3.jpg">
+                        <div class="layer">
+                            <h3>Personal Blog</h3>
+                            <p>
+                                A platform for sharing personal stories, insights, and experiences, fostering community engagement and creativity.
+                            </p>
+                            <a href="#"><i class="fa-solid fa-link"></i></a>
+
+
+                        </div>
+
+                    </div>
+                </div>
+                <a href="#" class="btn">View More</a>
+
+            </div>
+        </div>
+
+
+       <!----------------- Contact Section ------------------->
+
+
+       <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p> <i class="fa-regular fa-paper-plane"></i> ali787ch+work@gmail.com</p>
+
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/ali-787-ch/"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://x.com/Ali787Ch"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/ali.__.ch_/"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://github.com/Ali-Ch-001"><i class="fa-brands fa-github"></i></a>
+                        
+
+                    </div>
+                    <a href="files/Ali-Mohsin-Resume.pdf" id="Download" download class="btn btn2">Download CV</a>
+
+
+                </div>
+
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Full Name" required>
+                        <input type="email"name="Email" placeholder="Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="status"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <div class="container">
+                <p>Copyright © 2024 Ali. All Rights Reserved.</p>
+            </div>
+        </div>
+
+
+       </div>
+
+
+    
+</body>
+</html>
