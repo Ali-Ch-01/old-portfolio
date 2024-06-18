@@ -597,14 +597,6 @@ nav .fas{
         font-size: 14px;
     }
 
-    .social-icons {
-        margin-top: 15px; /* Reduce top margin for spacing */
-    }
-
-    .social-icons a {
-        font-size: 25px; /* Adjust font size for smaller screens */
-        margin: 0 10px; /* Adjust horizontal margin for smaller screens */
-    }
 
 
 }
